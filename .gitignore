@@ -1,0 +1,125 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/
+bin/
+obj/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+*.cmake
+
+# Compiled binaries
+*.exe
+*.out
+*.app
+*.elf
+*.bin
+*.hex
+
+# Object files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Precompiled headers
+*.gch
+*.pch
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+
+# VS Code specific
+.vscode/launch.json
+.vscode/tasks.json
+.vscode/c_cpp_properties.json
+
+# CLion
+*.iml
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+*.log.*
+
+# Test outputs
+test_results.xml
+coverage/
+*.gcda
+*.gcno
+*.gcov
+
+# Package managers
+conan.lock
+conanfile.txt
+vcpkg_installed/
+
+# Documentation build
+docs/_build/
+docs/html/
+docs/latex/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Raylib specific (if building from source)
+raylib/build/
+
+# Local config files
+keypad.cfg.local
+cheats.txt.local
+*.local
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.jks
+*.keystore
+
+# Databases, dumps, and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql
+backups/
+
+# Third-party ROM binaries
+roms/*.ch8
+roms/*.rom
