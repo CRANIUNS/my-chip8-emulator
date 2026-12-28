@@ -216,7 +216,6 @@ my-chip8-emulator/
 ├── .gitignore
 ├── CMakeLists.txt
 ├── LICENSE
-├── NOTICE
 └── README.md
 ```
 
@@ -237,15 +236,9 @@ Projeto funcional em estágio educacional/inicial (`v1.0.0`). Limitações conhe
 
 ## Licença
 
-Este projeto é distribuído sob a **PolyForm Noncommercial License 1.0.0** (`PolyForm-Noncommercial-1.0.0`) — consulte os arquivos [`LICENSE`](LICENSE) e [`NOTICE`](NOTICE) para o texto integral.
+Este projeto é distribuído sob a **MIT License** — consulte o arquivo [`LICENSE`](LICENSE) para o texto integral (`Copyright (c) 2026 CRANIUNS`).
 
-- **Permitido gratuitamente (uso não comercial):** usar, estudar, copiar, modificar, criar trabalhos derivados e redistribuir para fins não comerciais (uso pessoal, estudo, pesquisa, hobby, instituições educacionais, organizações sem fins lucrativos ou órgãos públicos), mantendo os termos da licença e o aviso obrigatório (`Required Notice`).
-- **Uso comercial:** proibido sem autorização prévia. Qualquer uso comercial ou monetização requer permissão explícita e licença comercial concedida por **CRANIUNS**.
-- **Nota:** trata-se de uma licença *source-available* (não classificada como Open Source pela OSI justamente por restringir uso comercial).
-
-```text
-Required Notice: Copyright (c) 2026 CRANIUNS (https://github.com/CRANIUNS)
-```
+Ela permite uso pessoal e comercial, modificação, distribuição e sublicenciamento, desde que o aviso de copyright e o texto da licença sejam preservados nas cópias ou partes substanciais do software.
 
 ---
 
